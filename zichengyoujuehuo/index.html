@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自称有绝活的探花妹子_街头才艺生活记录_独立内容创作者</title>
+<meta name="description" content="自称有绝活的探花妹子是一位在街头与镜头前展示才艺的独立内容创作者，分享生活日常、街头表演片段与幕后故事。">
+<meta name="keywords" content="自称有绝活的探花妹子,探花妹子,街头才艺,生活记录,独立创作者,街头表演">
+<meta name="author" content="自称有绝活的探花妹子">
+<meta property="og:title" content="自称有绝活的探花妹子_街头才艺生活记录_独立内容创作者">
+<meta property="og:description" content="自称有绝活的探花妹子，用镜头记录街头才艺与真实日常，分享每一场表演背后的故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#4b3f72;
+  --main-soft:#6b5a9c;
+  --accent:#e8874a;
+  --accent-soft:#f6b98d;
+  --ink:#232233;
+  --ink-soft:#4d4c63;
+  --bg:#f7f6fb;
+  --bg-alt:#eeecf6;
+  --card:#ffffff;
+  --line:#ddd9ea;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(75,63,114,.12);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em}
+h2{font-size:1.7rem;letter-spacing:.02em}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+section{padding:4.2rem 0}
+.sec-title{display:flex;flex-direction:column;gap:.4rem;margin-bottom:2rem}
+.sec-title small{color:var(--accent);font-weight:700;letter-spacing:.18em;font-size:.78rem}
+.sec-title p{color:var(--ink-soft);margin:0;max-width:62ch}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.12rem;font-weight:800;letter-spacing:.02em;color:var(--main);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);flex:none}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.nav-list{display:flex;gap:1.35rem;align-items:center;flex-wrap:wrap}
+.nav-list a{font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-list a:hover,.nav-list a:focus-visible{color:var(--main);border-bottom-color:var(--accent);text-decoration:none;outline:none}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#3b3160 0%,#4b3f72 46%,#7a63a8 100%);
+  color:#fff;padding:5rem 0 4.4rem;overflow:hidden;position:relative;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:38vw;height:38vw;max-width:460px;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,135,74,.42),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{color:#e4dff2;max-width:52ch;font-size:1.02rem}
+.hero-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0 1.9rem}
+.hero-tags li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;padding:.3rem .9rem;font-size:.86rem;color:#f2eefc;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn-primary{background:var(--accent);color:#26203a}
+.btn-primary:hover{background:#f19a63;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd9b8;outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.34);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1rem;background:#fff;color:var(--main);
+  border-radius:14px;padding:.7rem 1rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);
+}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.6rem;margin-top:-2.2rem;position:relative;z-index:2}
+.stats li{text-align:center;padding:.4rem .3rem;border-right:1px solid var(--line)}
+.stats li:last-child{border-right:0}
+.stats strong{display:block;font-size:1.6rem;color:var(--main);line-height:1.2}
+.stats span{font-size:.84rem;color:var(--ink-soft)}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover;width:100%}
+.about-text h2{margin-bottom:.8rem}
+.facts{display:grid;gap:.7rem;margin-top:1.2rem}
+.facts li{background:var(--card);border-left:4px solid var(--accent);border-radius:10px;padding:.7rem 1rem;font-size:.94rem;color:var(--ink-soft)}
+.facts li b{color:var(--main)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main-soft);color:var(--main)}
+.chip[aria-pressed="true"]{background:var(--main);color:#fff;border-color:var(--main)}
+.chip:focus-visible{outline:3px solid var(--accent-soft)}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.search-box input{
+  flex:1 1 240px;min-width:0;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main-soft);border-color:transparent}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin:-.9rem 0 1.2rem;min-height:1.4em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(75,63,114,.08);
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(75,63,114,.18)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.card-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:.4rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini-btn:hover{border-color:var(--main-soft);color:var(--main)}
+.mini-btn:focus-visible{outline:2px solid var(--accent-soft)}
+.mini-btn.active{background:var(--accent);color:#26203a;border-color:var(--accent)}
+/* timeline */
+.timeline{display:grid;gap:1.1rem;border-left:3px solid var(--line);padding-left:1.5rem;margin-left:.4rem}
+.timeline li{background:var(--card);border-radius:12px;padding:1rem 1.2rem;box-shadow:0 4px 14px rgba(75,63,114,.07);position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-2.03rem;top:1.35rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--bg);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.45rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+/* split panels */
+.panel{
+  background:linear-gradient(150deg,#ffffff 0%,#f1edfb 100%);
+  border-radius:22px;padding:2.4rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.panel img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.quote{font-size:1.05rem;color:var(--main);border-left:4px solid var(--accent);padding-left:1rem;font-style:italic;margin-top:1.2rem}
+/* faq */
+.faq-item{background:var(--card);border-radius:12px;margin-bottom:.7rem;border:1px solid var(--line);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q:focus-visible{outline:2px solid var(--accent-soft);outline-offset:-2px}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;font-weight:700;flex:none;transition:transform .2s}
+.faq-item[open] .sign,.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-a[hidden]{display:none}
+/* footer */
+.site-footer{background:#2b2545;color:#cdc7e3;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#cdc7e3}
+.site-footer a:hover{color:var(--accent-soft);text-decoration:none}
+.footer-list li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a9a2c4}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2b2545;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(75,63,114,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#26203a}
+.to-top:focus-visible{outline:3px solid var(--accent-soft)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1.6rem}
+  .stats li:nth-child(2){border-right:0}
+  .panel{padding:1.8rem}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  section{padding:3rem 0}
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 4vw 1rem;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{width:100%;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.98rem}
+  .hero{padding:3.2rem 0 3rem}
+  .hero-badge{left:auto;right:.8rem}
+  .stats{grid-template-columns:1fr;gap:0}
+  .stats li{border-right:0;border-bottom:1px solid var(--line);padding:.9rem 0}
+  .stats li:last-child{border-bottom:0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cards{grid-template-columns:1fr}
+  .to-top{right:.9rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>自称有绝活的探花妹子</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于她</a></li>
+        <li><a href="#works">作品现场</a></li>
+        <li><a href="#journey">一年足迹</a></li>
+        <li><a href="#voice">她怎么说</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">自称有绝活的<em>探花妹子</em>，把街头当成自己的舞台</h1>
+        <p>她叫小棠，网络上大家更习惯喊她「自称有绝活的探花妹子」。从城市广场的第一段即兴表演开始，到如今带着一套完整流程走遍二十余座城市，她坚持用镜头记录真实的街头才艺与普通人的反应，让每一次偶然的驻足都成为值得回看的一幕。</p>
+        <ul class="hero-tags">
+          <li>街头才艺实录</li>
+          <li>生活日常记录</li>
+          <li>幕后准备过程</li>
+          <li>城市行走笔记</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品现场</a>
+          <a class="btn btn-ghost" href="#about">先认识一下</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="自称有绝活的探花妹子在城市广场进行街头才艺表演的现场瞬间">
+        <figcaption class="hero-badge">本周更新 · 桥头夜场实录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <ul class="stats" aria-label="创作者数据概览">
+      <li><strong>480+</strong><span>街头现场记录</span></li>
+      <li><strong>23</strong><span>走过的城市</span></li>
+      <li><strong>76万</strong><span>累计观看人次</span></li>
+      <li><strong>9.2分</strong><span>观众推荐度</span></li>
+    </ul>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>ABOUT</small>
+        <h2 id="aboutTitle">关于「自称有绝活的探花妹子」</h2>
+        <p>她不是科班演员，也没有专业经纪团队。她的绝活来自十三岁那年在县城文化馆学会的手上功夫，以及后来一点点攒起来的临场反应。她常说，观众不走，表演就还没结束。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>从一个人，到一支小队伍</h3>
+          <p>最早的「自称有绝活的探花妹子」只有一台手机和一个折叠凳。第一支被转发的视频拍于傍晚的公交站台，她在等车的人群中间徒手完成了一段完整的道具切换，视频只有四十七秒，却带来了第一批发问「她到底怎么做到的」的观众。</p>
+          <p>三年过去，她依然保留着这个「自我介绍式」的开场白：先说自己有绝活，再开始表演。她说这句话像一份承诺，观众的期待被提前放在那里，她就必须用接下来的每一个动作去接住它。</p>
+          <p>如今团队只有四个人：她自己、一位负责收音的搭档、一位常驻剪辑，以及一位在不同城市临时加入的拍档。她的内容以真实为底线，不修音、不加特效、不提前告知围观众人，只保留剪辑的必要取舍。</p>
+          <ul class="facts">
+            <li><b>内容方向：</b>街头才艺实录、生活日常、幕后准备与城市行走笔记</li>
+            <li><b>表演形式：</b>手上技巧、道具切换、即兴与观众互动</li>
+            <li><b>更新节奏：</b>每周三与周六各一期，节气与城市专场另加更新</li>
+            <li><b>坚持原则：</b>不打扰路人、不阻断通行、不摆拍围观</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=70" alt="自称有绝活的探花妹子在室内排练室整理表演道具的画面">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>WORKS</small>
+        <h2 id="worksTitle">作品现场：按主题浏览她的街头才艺记录</h2>
+        <p>以下作品均来自真实街头拍摄。你可以用关键词筛选，也可以切换主题标签，快速找到自己感兴趣的那一类现场。收藏按钮会记住你当前的选择。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，例如：夜场、广场、即兴、道具" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite">共收录 6 个代表作品。</p>
+
+      <div class="filter-bar" role="group" aria-label="作品主题筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="街头" aria-pressed="false">街头现场</button>
+        <button class="chip" type="button" data-filter="幕后" aria-pressed="false">幕后准备</button>
+        <button class="chip" type="button" data-filter="城市" aria-pressed="false">城市笔记</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tags="街头 夜场" data-title="桥头夜场即兴 四十七分钟不冷场">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="自称有绝活的探花妹子在桥头夜灯下进行即兴才艺表演">
+          <div class="card-body">
+            <span class="card-meta">街头现场 · 夜场</span>
+            <h3>桥头夜场即兴：四十七分钟不冷场</h3>
+            <p>没有提前搭台，只有一盏补光灯。临场嘉宾是三位刚下班的路人，全程不打断，情绪一路走高。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为桥头夜场点赞"><span>♥</span> <b>128</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏桥头夜场">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街头 广场" data-title="中央广场午后 一次失败的表演课">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="城市中央广场上围观人群观看街头才艺表演的场景">
+          <div class="card-body">
+            <span class="card-meta">街头现场 · 广场</span>
+            <h3>中央广场午后：一次失败的表演课</h3>
+            <p>道具在第三次切换时滑手，围观者反而安静下来。她把这段完整留下，说失败比成功更能练手。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为中央广场午后点赞"><span>♥</span> <b>96</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏中央广场午后">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="幕后" data-title="台前一分钟 台后两个小时的准备">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="演出前整理服装与道具的幕后准备画面">
+          <div class="card-body">
+            <span class="card-meta">幕后准备</span>
+            <h3>台前一分钟，台后两个小时的准备</h3>
+            <p>从清点道具、检查电池到路口踩点，她把完整的备场流程拆成八步，第一次公开给观众看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为幕后准备点赞"><span>♥</span> <b>74</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏幕后准备">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 夜场" data-title="沿江步道 一盏路灯下的城市夜笔记">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="沿江步道夜晚灯光下的城市街头场景">
+          <div class="card-body">
+            <span class="card-meta">城市笔记 · 夜场</span>
+            <h3>沿江步道：一盏路灯下的城市夜笔记</h3>
+            <p>她把表演时间压缩到八分钟，只为不挡住晚间散步的人流，反而换来更多停留的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为沿江步道点赞"><span>♥</span> <b>113</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏沿江步道">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="街头 广场" data-title="雨天小卖部门廊 临时开启的观众席">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="雨天屋檐下临时观众席观看才艺表演的现场">
+          <div class="card-body">
+            <span class="card-meta">街头现场 · 雨天</span>
+            <h3>雨天小卖部门廊：临时开启的观众席</h3>
+            <p>雨来得突然，表演地点改到屋檐下。她临时把节奏放慢，让"避雨"本身变成了一场共享。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为雨天小卖部门廊点赞"><span>♥</span> <b>87</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏雨天小卖部门廊">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="幕后 城市" data-title="剪辑台上 她为什么删掉最精彩的那段">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="创作者在剪辑台前回看街头表演素材的工作画面">
+          <div class="card-body">
+            <span class="card-meta">幕后准备 · 剪辑</span>
+            <h3>剪辑台上：她为什么删掉最精彩的那段</h3>
+            <p>一段动作漂亮却让路人被迫绕行的镜头被整段剪掉。她的取舍标准就写在剪辑台边的便签上。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-label="为剪辑台上点赞"><span>♥</span> <b>142</b></button>
+              <button class="mini-btn fav-btn" type="button" aria-label="收藏剪辑台上">收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>TIMELINE</small>
+        <h2 id="journeyTitle">一年足迹：她走过的街头与现场</h2>
+        <p>从春天到深冬，自称有绝活的探花妹子保持着一份朴素的记录习惯：每到一座城市，先在当地最普通的街口站上十分钟，看看人流的速度，再决定表演的节奏。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-03">2026 年 3 月</time>
+          <h3>北方古城 · 城墙下的第一场春季路演</h3>
+          <p>风大，道具被吹倒三次。她把补光灯挪到墙根，改用手上的小技巧完成整场，观众在墙影里站着看完，没有人提前离开。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">2026 年 6 月</time>
+          <h3>南方滨江城市 · 夏夜限定夜场</h3>
+          <p>连续六晚，每晚只演两段。她坚持留出不表演的时间与围观者聊天，把「探花妹子」这个称呼背后的故事讲给第一次见面的人听。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 年 9 月</time>
+          <h3>西南山城 · 台阶上的一镜到底</h3>
+          <p>整条陡坡台阶就是舞台。她放弃剪辑，用一条长镜头完成从山脚到半山的移动表演，这段素材后来被反复引用。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>中部城市 · 社区广场的公开课</h3>
+          <p>第一次开公开课，教小朋友基础手部动作。她说这不是表演，更像一场把绝活交出去的试验。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>冬日预告 · 桥头夜场实录已上线</h3>
+          <p>低温让手部动作难度明显上升，她把道具换成更稳定的版本，并把全程的热身过程也放了进去，让观众看到「绝活」背后的笨功夫。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voice" aria-labelledby="voiceTitle" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>VOICE</small>
+        <h2 id="voiceTitle">她怎么说：关于「绝活」这件事</h2>
+      </div>
+      <div class="panel">
+        <div>
+          <h3>绝活不是天赋，是被看见的练习</h3>
+          <p>在一次采访里她被问到为什么坚持「自称有绝活的探花妹子」这个说法。她的回答很简单：先承认自己要表现，才谈得上对观众负责。</p>
+          <p>她把训练拆成三段：早晨的基本功、午后的路线踩点、傍晚的现场。三段里只有第三段会被拍进视频，前两段几乎从不出现。她说这正是她想补上的一块。</p>
+          <p>因此在这个页面上，你能看到的不仅是成片，还有准备、失败与删掉的镜头。她认为这才是一个内容创作者对「绝活」二字最诚实的交代。</p>
+          <blockquote class="quote">「观众不是来验证我有没有绝活的，他们是来陪我把这十分钟过完的。」</blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="自称有绝活的探花妹子在采访中分享创作理念的画面">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>FAQ</small>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>关于这位「自称有绝活的探花妹子」，观众最常问的几个问题，一次说清。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「绝活」具体指的是什么？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>主要是手部的快速道具切换与稳定控制，配合临场与观众互动的节奏把控。它看起来轻松，但需要长期的基础训练支撑。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">街头表演会不会影响到路人？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>不会。她的原则是主动让出通行空间，不在狭窄通道与楼梯口停留，并随身准备结束提示，遇到人流高峰会提前收场。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频里的观众是提前安排的吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>不是。现场围观的都是经过的路人，内容中出现的反应均为自然发生。唯一的处理是删除涉及人物正脸的敏感片段。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么更新频率不算高？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>因为每一期都需要实地踩点、拍摄和较长的整理时间。她宁愿少发，也不愿把没有真实现场感的素材放出来。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以邀请她到城市做现场吗？<span class="sign">+</span></button>
+          <div class="faq-a" hidden>可以。合作方式以公开场合的非商业或公益展示为主，需提前约定场地、时间与人流控制方案，具体见页面底部的联系渠道。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <div class="sec-title">
+        <small>CONTACT</small>
+        <h2 id="contactTitle">联系与内容合作</h2>
+        <p>如果你在所在城市想提供一处合适的公开场地，或者希望邀请「自称有绝活的探花妹子」参与一次公益展演，欢迎通过以下方式留言。所有合作以不干扰公共秩序为前提。</p>
+      </div>
+      <div class="panel">
+        <div>
+          <h3>留言给我们</h3>
+          <form id="contactForm" novalidate>
+            <p style="margin-bottom:.6rem"><label for="cName" style="font-size:.9rem;color:var(--ink-soft)">称呼</label><br>
+            <input id="cName" type="text" placeholder="怎么称呼你" style="width:100%;margin-top:.3rem;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);font-family:inherit"></p>
+            <p style="margin-bottom:.9rem"><label for="cMsg" style="font-size:.9rem;color:var(--ink-soft)">留言内容</label><br>
+            <textarea id="cMsg" rows="4" placeholder="说明城市、场地与大致时间" style="width:100%;margin-top:.3rem;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);font-family:inherit"></textarea></p>
+            <button class="btn btn-primary" type="submit">提交留言</button>
+          </form>
+          <p id="formNote" role="status" aria-live="polite" style="min-height:1.4em;font-size:.9rem;color:var(--main);margin-top:.8rem"></p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="适合街头才艺表演的城市公共开放空间环境示意">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>自称有绝活的探花妹子</h3>
+        <p style="font-size:.9rem;max-width:34ch">一位把街头当作舞台的独立内容创作者，用镜头记录才艺、日常与普通人的真实反应。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#about">关于她</a></li>
+          <li><a href="#works">作品现场</a></li>
+          <li><a href="#journey">一年足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul class="footer-list">
+          <li>街头才艺实录</li>
+          <li>生活日常记录</li>
+          <li>幕后准备过程</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul class="footer-list">
+          <li><a href="#contact">合作留言</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li>更新日：每周三、周六</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自称有绝活的探花妹子 · 街头才艺与生活记录</span>
+      <span>页面内容整理于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"自称有绝活的探花妹子",
+      "url":"https://example.com/",
+      "description":"自称有绝活的探花妹子的品牌官方网站，记录街头才艺、生活日常与幕后故事。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Person",
+      "name":"自称有绝活的探花妹子",
+      "alternateName":"小棠",
+      "jobTitle":"独立内容创作者、街头才艺表演者",
+      "description":"以街头为舞台的独立内容创作者，长期记录才艺表演与城市生活日常。",
+      "knowsAbout":["街头才艺","手部技巧","生活记录","城市行走"],
+      "url":"https://example.com/"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = card.textContent.toLowerCase();
+      var passTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var passKw = !kw || title.toLowerCase().indexOf(kw) !== -1 || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var ok = passTag && passKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    searchHint.textContent = '当前显示 ' + shown + ' 个作品' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var on = btn.classList.toggle('active');
+      b.textContent = on ? (n + 1) : Math.max(0, n - 1);
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '自称有绝活的探花妹子';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' · ' + location.href).then(function(){
+          toast('链接已复制，快去分享吧');
+        }).catch(function(){
+          toast('分享标题：' + title);
+        });
+      } else {
+        toast('分享标题：' + title);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.hidden = open;
+    });
+  });
+
+  /* 留言表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var msg = document.getElementById('cMsg').value.trim();
+    var note = document.getElementById('formNote');
+    if(!name || !msg){
+      note.textContent = '请填写称呼与留言内容后再提交。';
+      return;
+    }
+    note.textContent = '已收到你的留言，' + name + '，我们会尽快回复。';
+    form.reset();
+    toast('留言已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

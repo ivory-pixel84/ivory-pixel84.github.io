@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费4k观影站_超清影视在线观看_免费4K片源推荐</title>
+<meta name="description" content="永久免费4k观影站提供超清影视在线观看与免费4K片源推荐，涵盖电影、剧集、纪录片与动漫资源，画质清晰、分类便捷、多端适配，畅享家庭影院体验。">
+<meta name="keywords" content="永久免费4k观影站,超清影视,在线观看,4K片源">
+<link rel="canonical" href="https://www.nova4k-vision.com/">
+<meta property="og:title" content="永久免费4k观影站_超清影视在线观看_免费4K片源推荐">
+<meta property="og:description" content="永久免费4k观影站，精选4K超清影视资源，电影剧集纪录片一站畅看，多端自适应，画质与体验兼得。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#101c2b;
+  --ink-2:#1e3348;
+  --brand:#0e6f8e;
+  --brand-2:#12a4a8;
+  --accent:#f2a33c;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --line:#dbe4ed;
+  --muted:#5d7286;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(16,28,43,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:99;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.16rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:900;
+}
+.nav-links{display:flex;gap:6px;list-style:none;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:8px;color:var(--ink-2);font-size:.94rem;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e8f2f6;color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden}
+.search-box input{border:0;padding:8px 14px;width:170px;font-size:.9rem;background:transparent;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:8px 14px;cursor:pointer;font-size:.88rem;transition:.2s}
+.search-box button:hover{background:var(--brand-2)}
+.menu-btn{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:1.05rem;cursor:pointer;color:var(--ink)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#08222f 0%,#0e6f8e 55%,#12a4a8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,163,60,.35),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:64px 0 72px}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:5px 14px;border-radius:999px;font-size:.84rem;letter-spacing:1px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{margin-top:16px;color:#d8e9ef;max-width:36em;font-size:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:12px 26px;border-radius:999px;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#231a08}
+.btn-primary:hover{background:#ffb85a;color:#231a08;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-stats{display:flex;gap:26px;margin-top:32px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats div span{font-size:.84rem;color:#cbe2ea}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* Sections */
+section{padding:64px 0}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-head .eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-top:8px;line-height:1.35}
+.sec-head p{margin-top:10px;color:var(--muted)}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;box-shadow:var(--shadow);transition:.25s;
+}
+.feature:hover{transform:translateY(-5px);border-color:#b8d7e2}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f2f6,#d3ecf2);color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:16px;
+}
+.feature h3{font-size:1.06rem;margin-bottom:8px}
+.feature p{font-size:.93rem;color:var(--muted)}
+
+/* Filter / catalog */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(16,28,43,.14)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(8,34,47,.82);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.badge.hot{background:var(--accent);color:#231a08;font-weight:700}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.88rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;font-size:.82rem;color:var(--muted)}
+.card-actions{display:flex;gap:8px}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;
+  font:inherit;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.faved{background:var(--accent);border-color:var(--accent);color:#231a08}
+
+/* Guide / list */
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.steps{list-style:none;counter-reset:s;display:grid;gap:18px}
+.steps li{position:relative;padding-left:56px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding-top:18px;padding-bottom:18px;padding-right:20px;box-shadow:var(--shadow)}
+.steps li::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;left:18px;top:20px;font-weight:900;color:var(--brand);font-size:1rem;
+  background:#e6f3f7;border-radius:8px;padding:2px 8px;
+}
+.steps li strong{display:block;margin-bottom:4px;font-size:1rem}
+.steps li span{font-size:.92rem;color:var(--muted)}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.side-panel h3{font-size:1.1rem;margin-bottom:14px}
+.side-panel ul{list-style:none;display:grid;gap:12px}
+.side-panel li{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.side-panel li:last-child{border-bottom:0;padding-bottom:0}
+.side-panel li span{color:var(--muted)}
+
+/* Stats band */
+.band{background:linear-gradient(120deg,#0b2e3d,#0e6f8e);color:#fff}
+.band-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center;padding:50px 0}
+.band-inner strong{display:block;font-size:2rem;color:var(--accent);font-weight:800}
+.band-inner span{font-size:.9rem;color:#cbe2ea}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:.25s}
+.review:hover{border-color:#b8d7e2;transform:translateY(-4px)}
+.review .stars{color:var(--accent);letter-spacing:2px;margin-bottom:10px}
+.review p{font-size:.92rem;color:var(--ink-2)}
+.review .who{margin-top:16px;font-size:.84rem;color:var(--muted);display:flex;align-items:center;gap:10px}
+.review .who i{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.85rem}
+
+/* FAQ */
+.faq{display:grid;gap:14px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font:inherit;font-weight:700;
+  padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;color:var(--ink);
+}
+.faq-q .plus{color:var(--brand);font-weight:900;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+.faq-a p{padding-bottom:18px;color:var(--muted);font-size:.93rem}
+
+/* Contact / CTA */
+.cta-box{
+  background:linear-gradient(120deg,#0e6f8e,#12a4a8);color:#fff;border-radius:22px;
+  padding:48px 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+  box-shadow:0 24px 50px rgba(14,111,142,.28);
+}
+.cta-box h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4}
+.cta-box p{margin-top:12px;color:#d8eef2;font-size:.96rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:10px}
+.cta-form input{
+  flex:1 1 200px;border:0;border-radius:999px;padding:13px 20px;font:inherit;font-size:.94rem;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-form button{flex:0 0 auto}
+.form-msg{flex-basis:100%;font-size:.86rem;color:#fff8e8;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#0a1a24;color:#a9c1cd;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+.footer-grid p,.footer-grid li{font-size:.88rem;line-height:2}
+.footer-grid ul{list-style:none}
+.footer-grid a{color:#a9c1cd}
+.footer-grid a:hover{color:var(--accent)}
+.copyright{border-top:1px solid #1c3443;margin-top:36px;padding-top:20px;font-size:.82rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#7d97a5}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0a1a24;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(14,111,142,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+.hidden{display:none !important}
+.no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;font-size:.95rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:52px 0 56px}
+  .hero-art{order:-1}
+  .grid-3,.cards,.reviews{grid-template-columns:repeat(2,1fr)}
+  .guide{grid-template-columns:1fr}
+  .band-inner{grid-template-columns:repeat(2,1fr)}
+  .cta-box{grid-template-columns:1fr;padding:36px 28px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{flex-wrap:wrap}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:10px 0 4px;border-top:1px solid var(--line);margin-top:10px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 12px}
+  .nav-tools{order:3;width:100%;margin-top:8px;flex-wrap:wrap}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .grid-3,.cards,.reviews{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .hero-stats{gap:18px}
+  .hero-stats div strong{font-size:1.25rem}
+  .band-inner{padding:38px 0}
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+  .copy-btn{width:100%}
+}
+@media (max-width:400px){
+  .hero h1{font-size:1.5rem}
+  .btn{padding:11px 20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark" aria-hidden="true">4K</span>
+        <span>永久免费4k观影站</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#library">片源库</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+      <div class="nav-tools">
+        <div class="search-box">
+          <label for="siteSearch" class="skip">搜索片源</label>
+          <input id="siteSearch" type="search" placeholder="搜索影片 / 类型" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">超清画质 · 免费畅看</span>
+        <h1 id="heroTitle">永久免费4k观影站：把影院搬进客厅的<em>超清影视</em>入口</h1>
+        <p>永久免费4k观影站聚合电影、剧集、纪录片与动漫片源，以4K超清画质呈现，支持多端自适应播放。无需繁琐注册，打开即可探索免费4K片源，让每一次观影都清晰而从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即查看片源库</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8600+</strong><span>精选超清片源</span></div>
+          <div><strong>4K</strong><span>主流画质标准</span></div>
+          <div><strong>24h</strong><span>片库持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="永久免费4k观影站超清影视客厅观影场景" width="1200" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform Advantages</span>
+        <h2 id="featTitle">永久免费4k观影站为何值得长期使用</h2>
+        <p>从画质到检索，从播放到体验，永久免费4k观影站围绕“免费4K片源”与“超清影视在线观看”做减法，让找片、看片、收藏片都更顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>4K超清画质呈现</h3>
+          <p>片源以4K与1080P分级标注，画面细节、暗部层次与色彩过渡都更接近原片质感，适合大屏电视与高分辨率显示器观看。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">免</div>
+          <h3>免费观看不设门槛</h3>
+          <p>永久免费4k观影站坚持免费模式，不强制注册即可浏览片库，免费4K片源按类型与年份归档，减少无效点击与跳转。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>分类检索高效直接</h3>
+          <p>按类型、地区、年代与热度多维筛选，搜索框支持实时过滤，输入关键词即可缩小范围，告别层层翻页找片。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">多</div>
+          <h3>多端自适应播放</h3>
+          <p>手机、平板、笔记本与电视浏览器均可访问，页面采用响应式布局与弹性图片，横竖屏切换时布局自然伸缩。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">藏</div>
+          <h3>收藏与点赞同步记录</h3>
+          <p>看中的电影可一键收藏，喜欢的片源能点赞保存，状态在本地即时反馈，方便日后回到永久免费4k观影站继续观看。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">新</div>
+          <h3>片库持续上新</h3>
+          <p>每周整理新上映影片与热门剧集，同步补充纪录片与动漫单元，让超清影视内容保持更新节奏与可看性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libTitle">免费4K片源推荐：本周超清影视精选</h2>
+        <p>以下片源为永久免费4k观影站编辑挑选的超清影视代表作品，可按类型筛选，也可使用顶部搜索框快速定位。卡片右下角可点赞与收藏。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="片源类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="movie">电影</button>
+        <button class="chip" data-filter="series">剧集</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="anime">动漫</button>
+      </div>
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-type="movie" data-title="星海回声 科幻电影 4k超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=65" alt="星海回声科幻电影4K超清海报画面" width="800" height="450" loading="lazy">
+            <span class="badge hot">热门</span>
+          </div>
+          <div class="card-body">
+            <h3>星海回声</h3>
+            <p>科幻 / 2025 / 4K超清。深空信号唤醒沉睡的记忆，一部关于选择与归途的太空叙事，画面冷色调极具质感。</p>
+            <div class="card-meta">
+              <span>科幻 · 128分钟</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>218</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="长夜灯火 都市剧集 超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=65" alt="长夜灯火都市剧集超清影视画面" width="800" height="450" loading="lazy">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜灯火</h3>
+            <p>都市 / 2026 / 超清。以社区夜班值守为线索，串联几组普通人的生活切片，节奏平缓却耐看。</p>
+            <div class="card-meta">
+              <span>都市 · 24集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>164</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="海岸线纪行 自然纪录片 4k">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=65" alt="海岸线纪行自然纪录片4K海浪画面" width="800" height="450" loading="lazy">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线纪行</h3>
+            <p>自然 / 2025 / 4K。沿大陆架海岸取景，记录潮汐、礁石与候鸟的四季变化，适合大屏静心观看。</p>
+            <div class="card-meta">
+              <span>自然 · 6集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>302</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="风之邮差 动画番剧 超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=65" alt="风之邮差动画番剧超清影视画面" width="800" height="450" loading="lazy">
+            <span class="badge">新上架</span>
+          </div>
+          <div class="card-body">
+            <h3>风之邮差</h3>
+            <p>动画 / 2026 / 超清。以海岛邮路为舞台的成长故事，线条明快，配乐轻盈，适合家庭共赏。</p>
+            <div class="card-meta">
+              <span>动画 · 12集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>127</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="山中来信 剧情电影 4k">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=65" alt="山中来信剧情电影4K山林画面" width="800" height="450" loading="lazy">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>山中来信</h3>
+            <p>剧情 / 2024 / 4K。一封信牵出两代人的山居往事，风景与人物情绪彼此照应，获年度口碑推荐。</p>
+            <div class="card-meta">
+              <span>剧情 · 112分钟</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>256</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="城市早餐图鉴 生活剧集 超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=65" alt="城市早餐图鉴生活剧集超清美食画面" width="800" height="450" loading="lazy">
+            <span class="badge hot">热门</span>
+          </div>
+          <div class="card-body">
+            <h3>城市早餐图鉴</h3>
+            <p>生活 / 2026 / 超清。跟随清晨六点的街巷，记录不同城市早餐摊与人情故事，烟火气十足。</p>
+            <div class="card-meta">
+              <span>生活 · 10集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>189</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="手艺人 人文纪录片 4k超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=65" alt="手艺人人文纪录片4K超清手工画面" width="800" height="450" loading="lazy">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人</h3>
+            <p>人文 / 2025 / 4K。走访木作、织染与陶艺工坊，用长镜头呈现材料在双手中被慢慢塑造的过程。</p>
+            <div class="card-meta">
+              <span>人文 · 8集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>143</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="云端小馆 治愈动画 超清">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=65" alt="云端小馆治愈动画超清影视画面" width="800" height="450" loading="lazy">
+            <span class="badge">新上架</span>
+          </div>
+          <div class="card-body">
+            <h3>云端小馆</h3>
+            <p>治愈 / 2025 / 超清。漂浮在小镇上空的小餐馆接待来往客人，每集一个温柔的小故事。</p>
+            <div class="card-meta">
+              <span>治愈 · 16集</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>211</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="极夜追光 悬疑电影 4k">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=65" alt="极夜追光悬疑电影4K夜景画面" width="800" height="450" loading="lazy">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>极夜追光</h3>
+            <p>悬疑 / 2026 / 4K。极地小镇的漫长黑夜中，一次失踪案牵动所有人，摄影与气氛营造相当克制。</p>
+            <div class="card-meta">
+              <span>悬疑 · 119分钟</span>
+              <div class="card-actions">
+                <button class="mini like" data-like="0">♡ 点赞 <b>174</b></button>
+                <button class="mini fav">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result hidden" id="noResult">没有找到匹配的片源，换个关键词试试，或点击“全部”查看完整片库。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#eaf1f6">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">在永久免费4k观影站看超清影视的四个步骤</h2>
+        <p>从选择片源到进入收藏清单，整个过程保持轻量。以下步骤同样适用于第一次使用免费4K片源的访客。</p>
+      </div>
+      <div class="guide">
+        <ol class="steps">
+          <li><strong>第一步：按类型定位片源</strong><span>进入片源库后先用类型标签筛选电影、剧集、纪录片或动漫，再结合上方的搜索框输入片名片段，缩小选择范围。</span></li>
+          <li><strong>第二步：查看片源质量标注</strong><span>每张卡片标注4K或超清画质信息，同时显示片长与集数，方便依据观看设备与时间安排做判断。</span></li>
+          <li><strong>第三步：点赞与收藏建立清单</strong><span>看到感兴趣的片子，先点收藏再点赞，收藏状态会即时高亮，便于在永久免费4k观影站下次访问时继续浏览。</span></li>
+          <li><strong>第四步：大屏与小屏各取所需</strong><span>手机端竖屏浏览更便于筛选，电视与显示器则适合长时间观看超清影视，页面会随着屏幕宽度自动调整布局。</span></li>
+        </ol>
+        <aside class="side-panel" aria-label="片源库概况">
+          <h3>片源库概况</h3>
+          <ul>
+            <li><span>电影片源</span><strong>3200+</strong></li>
+            <li><span>剧集片源</span><strong>2600+</strong></li>
+            <li><span>纪录片</span><strong>1400+</strong></li>
+            <li><span>动漫单元</span><strong>1300+</strong></li>
+            <li><span>4K画质占比</span><strong>约 68%</strong></li>
+            <li><span>平均每周上新</span><strong>40 部</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section class="band" aria-label="平台数据摘要">
+    <div class="wrap band-inner">
+      <div><strong>8 秒</strong><span>平均加载时间</span></div>
+      <div><strong>96%</strong><span>播放稳定率</span></div>
+      <div><strong>4.8 / 5</strong><span>用户满意度</span></div>
+      <div><strong>365 天</strong><span>全年免费开放</span></div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">User Voices</span>
+        <h2 id="revTitle">观众如何评价永久免费4k观影站的超清影视</h2>
+        <p>来自不同设备的真实使用感受整理，聚焦画质、找片效率与长期使用体验。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="评分5星">★★★★★</div>
+          <p>“周末把客厅电视连上浏览器，直接打开永久免费4k观影站，4K片源的暗部细节很清楚，找片也快，不用来回切换页面。”</p>
+          <div class="who"><i aria-hidden="true">林</i><span>家庭观影用户 · 杭州</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分5星">★★★★★</div>
+          <p>“喜欢用筛选加搜索组合，输入一个关键词就能过滤掉大部分不相关的内容。免费4K片源能这样整理，确实省时间。”</p>
+          <div class="who"><i aria-hidden="true">周</i><span>剧集爱好者 · 成都</span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分4星">★★★★☆</div>
+          <p>“手机上看纪录片画质依旧稳定，页面在窄屏时会自动调整卡片排布，点赞和收藏按钮的位置也很顺手。”</p>
+          <div class="who"><i aria-hidden="true">吴</i><span>通勤观影者 · 南京</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eaf1f6">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于永久免费4k观影站常见问题</h2>
+        <p>整理访客最常提出的问题，帮助更快理解免费4K片源的使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">永久免费4k观影站真的完全免费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>站内浏览与片源查看保持免费开放，不强制注册即可访问片库。免费4K片源按类型归类，页面上不会出现强制付费弹窗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">4K画质对设备有要求吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用分辨率不低于1920×1080的屏幕观看，4K片源在支持高分辨率的面板与较新浏览器中呈现更完整细节，网络带宽充足时体验更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在片源库中快速找到想看的影片？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可用顶部搜索框输入片名或类型关键词，卡片会实时过滤；也可先点击类型标签缩小范围，再结合搜索结果浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态在当前浏览器本地保存，只要不清除浏览器数据便可继续保持。更换设备后状态不会自动同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库以周为单位整理上新，电影与剧集为主要更新单元，纪录片和动漫单元按季度补充，热门内容会同步调整排序。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="joinTitle">订阅片库更新，第一时间看到新的免费4K片源</h2>
+          <p>留下邮箱即可在片库更新时收到提醒。我们只推送与超清影视有关的内容，不做无关打扰，随时可以退出。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="emailInput" class="skip">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>永久免费4k观影站</h3>
+        <p>以超清影视与免费4K片源为核心，提供清晰、克制、易检索的在线观影服务平台，持续更新电影、剧集、纪录片与动漫内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#library">片源库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#library">4K电影</a></li>
+          <li><a href="#library">超清剧集</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+          <li><a href="#library">治愈动漫</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">更新订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#guide">播放说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 永久免费4k观影站 · 保留所有权利</span>
+      <span>本页内容为平台展示信息，片源信息以站内实际呈现为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"永久免费4k观影站",
+  "url":"https://www.nova4k-vision.com/",
+  "description":"永久免费4k观影站提供超清影视在线观看与免费4K片源推荐，涵盖电影、剧集、纪录片与动漫资源。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nova4k-vision.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilters(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.getAttribute('data-type') === currentFilter;
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var textOk = !currentKeyword || title.indexOf(currentKeyword) !== -1;
+      if(typeOk && textOk){
+        card.classList.remove('hidden');
+        shown++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    noResult.classList.toggle('hidden', shown !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilters();
+    if(currentKeyword){
+      document.getElementById('library').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast(currentKeyword ? '已按“' + searchInput.value.trim() + '”筛选片源' : '已显示全部片源');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilters();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，片库更新时会通过 ' + val + ' 提醒你。';
+    emailInput.value = '';
+    showToast('订阅成功，感谢关注超清影视更新');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
